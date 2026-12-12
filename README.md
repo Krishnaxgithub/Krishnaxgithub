@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Krishna Sharma</h1>
-<h3 align="center">Data Analytics & Machine Learning Enthusiast from India 🇮🇳</h3>
 
 <img align="right" alt="Coding" width="400" src="./assets/banner.gif" />
 
